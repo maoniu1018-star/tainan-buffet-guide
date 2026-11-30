@@ -6,7 +6,7 @@
 
 > 本清單是新聞線索，不代表已確認營業或收費。需逐家核對店家官方公告、電話及現場菜單後，才可加入正式餐廳資料。
 
-找到 10 則近期線索。
+找到 11 則近期線索。
 
 ## 漢來海港巨蛋店急宣「2月起暫停營業」吃到飽各分店改裝規劃先看 | 美食旅遊 | 生活 - NOWnews今日新聞
 
@@ -35,6 +35,13 @@
 - 來源：Google News
 - 關鍵字：台南 buffet 自助餐 開幕
 - 連結：https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHZndzQ2Q5WkhScDFaWWFYNTFkRGRSNloyLS15WHAxUUt3ZDJrVXZOdlRPQzg3RmZLU1hlcE5RSTBwU1gwUjN5eWR0TnNWMWRVeDV0QUlleWtPa3RL?oc=5
+
+## 台北大巨蛋美食｜新開幕島語Buffet自助餐廳：完整菜色、用餐價格、空間設計一次了解 - XINMEDIA欣傳媒
+
+- 日期：Tue, 24 Nov 2026 03:12:00 GMT
+- 來源：Google News
+- 關鍵字：台南 buffet 自助餐 開幕
+- 連結：https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tejVuSEhTVDBESXVKbWhDMG9mckprLUttR2FRQ2VjZXI1WnJfSVEyamFjSGFDNXozYWM3RTNUMmpBNGlacmt3dHZqQ182aDZR?oc=5
 
 ## 「島語」台北大巨蛋店搶先開箱！9 大餐檯必吃攻略 全台第 6 間「島語」2027 插旗台南 - 上報Up Media
 
