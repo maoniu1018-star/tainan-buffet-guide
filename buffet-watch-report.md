@@ -6,7 +6,7 @@
 
 > 本清單是新聞線索，不代表已確認營業或收費。需逐家核對店家官方公告、電話及現場菜單後，才可加入正式餐廳資料。
 
-找到 8 則近期線索。
+找到 10 則近期線索。
 
 ## 漢來海港巨蛋店急宣「2月起暫停營業」吃到飽各分店改裝規劃先看 | 美食旅遊 | 生活 - NOWnews今日新聞
 
@@ -22,12 +22,26 @@
 - 關鍵字：台南 吃到飽 新開幕
 - 連結：https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QZzF3Z04yZU1xdFpfSkE5bGFfQk16LUtzUm5oRE4xOW5HRi01Zkp4U1hGRXRYakZJLUdBSndyNUZIT1lkaWhrVU56N21jWXl0Y1YxangyUQ?oc=5
 
+## 台南吃到飽推薦：飯店Buffet、燒肉、火鍋懶人包，價格與特色一次看~ - 熱血玩台南。跳躍新世界
+
+- 日期：Thu, 26 Nov 2026 05:13:14 GMT
+- 來源：Google News
+- 關鍵字：台南 牛排 自助吧 吃到飽
+- 連結：https://news.google.com/rss/articles/CBMiSkFVX3lxTFBfM0dDWVFMU0YzS0dHOHpiNzd3ZURhUjJBNm4ySUtOUEtzQWx3TzdjM1RtY3hyaEdZQmtqZWd2UEVpSWUzbDF3UVJR?oc=5
+
 ## 2027年吃到飽布局曝光！「最難訂Buffet」島語台南店2月登場漢來海港「PREMIUM版」3月高雄LaLaport見客 - UDN
 
 - 日期：Thu, 26 Nov 2026 04:28:05 GMT
 - 來源：Google News
 - 關鍵字：台南 buffet 自助餐 開幕
 - 連結：https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHZndzQ2Q5WkhScDFaWWFYNTFkRGRSNloyLS15WHAxUUt3ZDJrVXZOdlRPQzg3RmZLU1hlcE5RSTBwU1gwUjN5eWR0TnNWMWRVeDV0QUlleWtPa3RL?oc=5
+
+## 「島語」台北大巨蛋店搶先開箱！9 大餐檯必吃攻略 全台第 6 間「島語」2027 插旗台南 - 上報Up Media
+
+- 日期：Mon, 23 Nov 2026 15:00:00 GMT
+- 來源：Google News
+- 關鍵字：台南 buffet 自助餐 開幕
+- 連結：https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUER0NGFCUWNWTmNKUU4zQzlCX2NaTlcwY2thZHBsTldwdjNlV2tzc0sxTGVlOENpZi1HemFMeFdaQWx6QnotZTV1VnZudVdKSzJ3UmJiNlZJRWs?oc=5
 
 ## 島語台南最快明年2月開幕！漢來海港升級版：3月高雄LaLaport見客 | 美食旅遊 | 生活 - NOWnews今日新聞
 
@@ -47,7 +61,7 @@
 
 - 日期：Mon, 23 Nov 2026 08:00:00 GMT
 - 來源：Google News
-- 關鍵字：台南 吃到飽 新開幕
+- 關鍵字：台南 buffet 自助餐 開幕
 - 連結：https://news.google.com/rss/articles/CBMihAFBVV95cUxNU2RZNlhTclhJbFJOdUdnbzRkcjZNTTlDclpNRXAtSzNLSTVyckJFM0NmQlk0SHJjeWZkUEpnUGpFTkZZXzlpWW5tVmdkX20wQVczR0txQlR2S3hBTzZ2NHVJWVhnNnhzYW01QnlsYWUwZ2ZmR2R2QjVMeHJQbjNRMHhrN3o?oc=5
 
 ## 島語大巨蛋店14道新菜搶先看　吃得到梭子蟹、帆立貝與燉羊肉 - ETtoday旅遊雲
