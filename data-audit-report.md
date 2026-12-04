@@ -119,3 +119,11 @@
 - 夏都城食百匯自助餐廳有兩個內容指向同一門市的介紹頁；已保留 chateau-city-buffet.html 作為主要頁，更新2026成人餐價、兒童收費、營業日與地址電話。
 - chateau-food-tainan.html 已設 noindex,follow，canonical 指向主要頁，並自 Sitemap 移除，避免重複頁互相競爭索引。
 - 目前已處理兩組重複頁：涮乃葉大全聯店、夏都城食百匯；主頁保持可索引，重複頁不再列入 Sitemap。
+
+
+## 重複及營業狀況待確認頁面處理（2026-12-04）
+- 饗麻饗辣台南永華旗艦店：更新2026/11/1起平日午餐NT$698、平日晚餐NT$798、假日NT$828及10%服務費，補齊地址、電話、營業時間與Restaurant結構化資料。
+- tsugar-lion-tainan.html 與 evergreen-tainan-buffet.html 指向同一台糖長榮酒店吃遍天下餐廳；前者已設 noindex,follow 並 canonical 指向主要頁，自Sitemap移除。
+- yakiniku-factory-tainan.html 與 bbq-factory-tainan.html 指向同一燒肉工廠門市；前者已設 noindex,follow 並 canonical 指向主要頁，自Sitemap移除。
+- xm-malaguo.html 與 xm-hotpot-tainan.html 指向同一XM麻辣鍋門市；前者已設 noindex,follow 並 canonical 指向主要頁，自Sitemap移除。
+- 隱岳閣港式料理台南雀客門市：官方現行營業狀況尚未確認，保留歷史頁但設 noindex,follow，自Sitemap移除，避免把待確認店家當作現行推薦。
