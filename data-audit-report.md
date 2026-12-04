@@ -113,3 +113,9 @@
 - 台南大飯店歐式自助餐：更新官方餐價、兒童收費、正確地址及電話。
 - 涮乃葉大全聯另有一個重複介紹頁 syabuyo-daquanlian.html，已設為 noindex 並 canonical 指向主要介紹頁，且自 Sitemap 移除，避免兩頁競爭同一收錄。
 - 上述主要頁面補上獨立 description、canonical、robots index/follow 與 Restaurant 結構化資料；Sitemap lastmod 更新為2026-12-04。
+
+
+## 重複頁處理（2026-12-04）
+- 夏都城食百匯自助餐廳有兩個內容指向同一門市的介紹頁；已保留 chateau-city-buffet.html 作為主要頁，更新2026成人餐價、兒童收費、營業日與地址電話。
+- chateau-food-tainan.html 已設 noindex,follow，canonical 指向主要頁，並自 Sitemap 移除，避免重複頁互相競爭索引。
+- 目前已處理兩組重複頁：涮乃葉大全聯店、夏都城食百匯；主頁保持可索引，重複頁不再列入 Sitemap。
