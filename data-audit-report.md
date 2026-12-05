@@ -127,3 +127,11 @@
 - yakiniku-factory-tainan.html 與 bbq-factory-tainan.html 指向同一燒肉工廠門市；前者已設 noindex,follow 並 canonical 指向主要頁，自Sitemap移除。
 - xm-malaguo.html 與 xm-hotpot-tainan.html 指向同一XM麻辣鍋門市；前者已設 noindex,follow 並 canonical 指向主要頁，自Sitemap移除。
 - 隱岳閣港式料理台南雀客門市：官方現行營業狀況尚未確認，保留歷史頁但設 noindex,follow，自Sitemap移除，避免把待確認店家當作現行推薦。
+
+
+## 最後一批餐廳介紹頁檢查（2026-12-05）
+- 月季特色鴛鴦火鍋：修正舊頁NT$349錯價，改為2026年5月實訪平日午餐參考價NT$449＋10%；補充自助吧、用餐時間、地址及電話。
+- 玉兔壽喜燒台南青年店：補正電話06-221-0501、營業時段及四種套餐價格，補充蔬菜、越光米、飲料、霜淇淋等自助吧內容。
+- 正老林羊肉爐安南、海安、善化、永康四店：依官方訂位頁與資料庫補齊地址、電話可確認欄位、自助吧內容、90分鐘用餐規則及各分店訂位入口；移除未能核實的固定價格與錯把可預約時段當營業時間的寫法。
+- 逐鹿炭火燒肉頁：網站 data.js 無對應門市紀錄，原頁地址及價格資料亦不足以核實，已設 noindex,follow 並自Sitemap移除，暫不當作有效推薦頁。
+- 六個主要頁面補上獨立 description、canonical、robots index/follow 及 Restaurant 結構化資料；Sitemap lastmod 更新為2026-12-05。
