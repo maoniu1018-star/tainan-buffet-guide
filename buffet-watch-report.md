@@ -1,12 +1,19 @@
 # 台南吃到飽新店／改裝動態追蹤
 
-更新日期：2026-12-05
+更新日期：2026-12-06
 監控範圍：近14天；分別搜尋吃到飽新開幕、自助吧改裝、火鍋自助吧、牛排自助吧、Buffet及現切肉店型。
 成功查詢：6／6 組
 
 > 本清單是新聞線索，不代表已確認營業或收費。需逐家核對店家官方公告、電話及現場菜單後，才可加入正式餐廳資料。
 
 找到 14 則近期線索。
+
+## 下午4點前進場可吃3小時　和牛涮新店民權店推限時優惠 - ETtoday旅遊雲
+
+- 日期：Sun, 06 Dec 2026 05:09:00 GMT
+- 來源：Google News
+- 關鍵字：台南 火鍋 自助吧 新店
+- 連結：https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HaHN4QVZDMG01ckt3Uk43eUlkUFprdmxBUjZRcUxKZmNRamlHYy1wNHdSbDdEZW9FY0lvOWZwemxuNnNPT2pZZWx4Nm14eWQwNFRqei1Uelk3QdIBT0FVX3lxTE43RndZamZSN09IajA2eFA3SHVaMWREbzlsanU2elNiTjJFUGYxTWxQNkx6WVZtQnNnajNZUUNyOXVFMWpWWm9YdUZPNTY5VlE?oc=5
 
 ## 全台17大吃到飽優惠！飯店buffet僅433元、買一送一　火鍋299元起 - NOWnews今日新聞
 
@@ -35,13 +42,6 @@
 - 來源：Google News
 - 關鍵字：台南 自助吧 改裝 餐廳
 - 連結：https://news.google.com/rss/articles/CBMiTEFVX3lxTE81MUtZeWpXdGxNYUc1NTJwRDMzU0N3ZEFGWkV6RjBBdUFWdS1qdU94QjEtMGlxRXhodExIbXUyZjZkWWhCdUVSMnBwRTfSAVJBVV95cUxOQmZTOTE0SEg5SDFELXNQN3lPQTZWc01DaVNuTmpUeWVsOWxhYVRWYUg5NFpnNUZKaGd3blZJc1BmeHVqWnZVR1oxOXUxYkFYeUln?oc=5
-
-## 台南神秘「水下美術館」即將開幕！全新絕美渡假村年底登場，設施亮點搶先看 - 食尚玩家
-
-- 日期：Thu, 26 Nov 2026 08:00:00 GMT
-- 來源：Google News
-- 關鍵字：台南 吃到飽 新開幕
-- 連結：https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QZzF3Z04yZU1xdFpfSkE5bGFfQk16LUtzUm5oRE4xOW5HRi01Zkp4U1hGRXRYakZJLUdBSndyNUZIT1lkaWhrVU56N21jWXl0Y1YxangyUQ?oc=5
 
 ## 2027年吃到飽布局曝光！「最難訂Buffet」島語台南店2月登場漢來海港「PREMIUM版」3月高雄LaLaport見客 - UDN
 
