@@ -1,14 +1,18 @@
 # 台南吃到飽新店／改裝動態追蹤
 
-更新日期：2026-12-10
+更新日期：2026-12-11
 監控範圍：近14天；分別搜尋吃到飽新開幕、自助吧改裝、火鍋自助吧、牛排自助吧、Buffet及現切肉店型。
-成功查詢：6／6 組
+成功查詢：5／6 組
 
 > 本清單是新聞線索，不代表已確認營業或收費。需逐家核對店家官方公告、電話及現場菜單後，才可加入正式餐廳資料。
 
-找到 5 則近期線索。
+找到 3 則近期線索。
 
-## 牛排只要99元！桃園人氣牛排館重新開幕，牛豬雞３款任選、限時３天 - 食尚玩家
+## 查詢異常
+
+- RSS 429：台南 自助吧 改裝 餐廳
+
+## 牛排99元限時吃３天！桃園人氣牛排館重新開幕，牛豬雞３款任選 - 食尚玩家
 
 - 日期：Wed, 09 Dec 2026 06:31:00 GMT
 - 來源：Google News
@@ -28,17 +32,3 @@
 - 來源：Google News
 - 關鍵字：台南 現切肉 自助吧
 - 連結：https://news.google.com/rss/articles/CBMiTEFVX3lxTE5JTzE4WFA4ajdMUGprMVdqcmpJWDU5amp0Y0VadmdnQm10enR1R0QtMEViTDQ5ZlNRUENEbGJMdlctYnB6R1dHT1Ztc3DSAVJBVV95cUxPSG1EWFFHaEFsenlnOFhfd3pSSFpnZDlSdHF0QThBdTI5WXQ4SVhFM0tJeE9IQU5GUlh6a3luNWpJdjczN0V0N1JzUko1ZmYzcFVB?oc=5
-
-## 島語2月將有台南店！最難訂位吃到飽今天開搶5分店座位　技巧快記 - NOWnews今日新聞
-
-- 日期：Tue, 01 Dec 2026 08:00:00 GMT
-- 來源：Google News
-- 關鍵字：台南 吃到飽 新開幕
-- 連結：https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KR3BLa1hUS2NuMXZDZldxYUxWakFXYzVfWmVCYmZRd0s0NkRIWFJHNk1sVGdzS2YyeGFVSUgwb0NxMkl6STdPNzlsSUHSAVJBVV95cUxPUGlTQldDR1dwUU5EdUJ6ZHFNaC1WMFBFTDNPZGJjTGY3Nl85TFhMdFJzWFMyU0FfdUNnSFlfVUpOUEtsMlFDNENpT1BXNk5GaUp3?oc=5
-
-## 台北唯一「雞湯大叔吃到飽」開幕！398元爽吃30款自助吧，３大開幕優惠搶看 - 食尚玩家
-
-- 日期：Mon, 30 Nov 2026 08:00:00 GMT
-- 來源：Google News
-- 關鍵字：台南 火鍋 自助吧 新店
-- 連結：https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mM0pYUDluVF9MT1EybnBRMmFJOG9sdl9zdHhLSzFGVlRlMngwUTk3ZElLSGxHOTZYa2RTeWwzWnMtRHNiazQ0S1BWdW5uejlTR09fQg?oc=5
