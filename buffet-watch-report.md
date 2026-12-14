@@ -1,19 +1,12 @@
 # 台南吃到飽新店／改裝動態追蹤
 
-更新日期：2026-12-13
+更新日期：2026-12-14
 監控範圍：近14天；分別搜尋吃到飽新開幕、自助吧改裝、火鍋自助吧、牛排自助吧、Buffet及現切肉店型。
 成功查詢：6／6 組
 
 > 本清單是新聞線索，不代表已確認營業或收費。需逐家核對店家官方公告、電話及現場菜單後，才可加入正式餐廳資料。
 
-找到 4 則近期線索。
-
-## 漢來美食11月營收5.97億元，島語最快2027年2月進駐台南南紡 - moonvoke.com
-
-- 日期：Thu, 10 Dec 2026 22:56:25 GMT
-- 來源：Google News
-- 關鍵字：台南 自助吧 改裝 餐廳
-- 連結：https://news.google.com/rss/articles/CBMieEFVX3lxTE9uZGlUN1RZdWluY3AzUTlaeTVkZWRCM3RSZTVDcTlET2tVTzU2bHU1SXJLSzR3THZQQ3BDMklsZ0Y1WV9ER3N6c3FYODR3aEFLdjlhNk9YcWxQZnFiRDFSUDVseDJPMV9LenVxSWJuVWJmRjYxU25RUQ?oc=5
+找到 2 則近期線索。
 
 ## 牛排99元限時吃３天！桃園人氣牛排館重新開幕，牛豬雞３款任選 - 食尚玩家
 
@@ -21,13 +14,6 @@
 - 來源：Google News
 - 關鍵字：台南 牛排 自助吧 吃到飽
 - 連結：https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Walo1U0ZyMS1TN3M0UWpCZ1lJYzNNTzRBSGlHY0RFWUtWYWxOM1RReDd1b0FFS0FTQkpsZHo1VTRmZHVXQVk3cFJUcFJnT2tuejFzOA?oc=5
-
-## 下午4點前進場可吃3小時　和牛涮新店民權店推限時優惠 - ETtoday旅遊雲
-
-- 日期：Sun, 06 Dec 2026 05:09:00 GMT
-- 來源：Google News
-- 關鍵字：台南 火鍋 自助吧 新店
-- 連結：https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HaHN4QVZDMG01ckt3Uk43eUlkUFprdmxBUjZRcUxKZmNRamlHYy1wNHdSbDdEZW9FY0lvOWZwemxuNnNPT2pZZWx4Nm14eWQwNFRqei1Uelk3QdIBT0FVX3lxTE43RndZamZSN09IajA2eFA3SHVaMWREbzlsanU2elNiTjJFUGYxTWxQNkx6WVZtQnNnajNZUUNyOXVFMWpWWm9YdUZPNTY5VlE?oc=5
 
 ## 全台17大吃到飽優惠！飯店buffet僅433元、買一送一　火鍋299元起 - NOWnews今日新聞
 
